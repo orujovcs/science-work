@@ -1,0 +1,81 @@
+.textarea-container {
+  display: flex;
+  flex-direction: column;
+
+  // textarea
+  .textarea {
+    cursor: text;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border: 1px solid #e6e6e6;
+    border-radius: 4px;
+    gap: 8px;
+    transition: 0.2s;
+    height: auto !important;
+
+    // title 
+    .title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 20px;
+      color: $primary;
+      span {
+        font-family: inherit;
+      }
+      button {
+        font-size: inherit;
+        svg {
+          width: 16px;
+          height: 16px;
+        }
+      }
+    }
+
+    span {
+      cursor: pointer;
+    }
+
+    &:hover,
+    &:has(textarea:focus) {
+      border-color: $black_secondary;
+    }
+    &:has(textarea:read-only) {
+      background-color: $background;
+      border-color: $stroke;
+      textarea {
+        cursor: default;
+      }
+      & svg {
+        fill: $primary;
+      }
+    }
+
+    &.error {
+      border-color: $danger !important;
+      & svg {
+        fill: $danger !important;
+      }
+    }
+
+    textarea {
+      resize: none;
+      border: none;
+      outline: none;
+      border-radius: inherit;
+      height: auto;
+      width: 100%;
+      font-size: 12px;
+      line-height: 20px;
+      color: #484a4c;
+      min-height: 48px;
+      background-color: inherit;
+    }
+  }
+}

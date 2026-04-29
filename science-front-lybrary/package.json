@@ -1,0 +1,26 @@
+{
+  "name": "request-security",
+  "version": "1.0.10",
+  "description": "HTTP request signing library",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "obfuscate": "javascript-obfuscator dist/index.cjs.js --output dist/index.cjs.js --config obfuscator.config.json && javascript-obfuscator dist/index.esm.js --output dist/index.esm.js --config obfuscator.config.json",
+    "build:prod": "npm run build && npm run obfuscate",
+    "release": "npm run build:prod && git add . && (git commit -m \"build: update dist\" || true) && npm version patch && git push origin main --follow-tags"
+  },
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^11.0.0",
+    "@types/node": "^25.5.0",
+    "javascript-obfuscator": "^4.1.1",
+    "rollup": "^4.0.0",
+    "rollup-plugin-dts": "^6.0.0",
+    "tslib": "^2.6.0",
+    "typescript": "^5.0.0"
+  }
+}

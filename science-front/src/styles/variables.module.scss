@@ -1,0 +1,27 @@
+:export {
+  // Colors
+  primary: $primary;
+  primary_light: $primary_light;
+  secondary: $secondary;
+  background: $background;
+  disable_background: $disable_background;
+  black: $black;
+  black_secondary: $black_secondary;
+  white: $white;
+  text_primary: $text_primary;
+  text_secondary: $text_secondary;
+  text_third: $text_third;
+  info: $info;
+  info_light: $info_light;
+  warning: $warning;
+  warning_light: $warning_light;
+  danger: $danger;
+  danger_light: $danger_light;
+  stroke: $stroke;
+
+  // Borders
+  inputBorder: $inputBorder;
+
+  // Shadows
+  shadow_primary: $shadow_primary;
+}

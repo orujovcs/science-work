@@ -1,0 +1,16 @@
+.message {
+  color: #666d71;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 24px;
+  &.error {
+    color: $danger;
+  }
+  &.warning {
+    color: $warning;
+  }
+  &.success {
+    color: $primary;
+  }
+}
